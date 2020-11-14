@@ -1,3 +1,7 @@
+# About
+
+The CheckLog macro reviews the current SAS log, external logs, or a directory of logs for issues, including lines with error, warning, invalid, or uninitialized messages. Further, additional messages have been identified that can be associated with issues, and some messages are ignored. CheckLog has several additional arguments for managing input, notifications, and how the macro operates.
+
 # Table of Contents
 * Introduction
   * [Dependencies](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#dependencies)
@@ -10,8 +14,6 @@
   * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
   * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
   * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
-
-The CheckLog macro reviews the current SAS log, external logs, or a directory of logs for issues, including lines with error, warning, invalid, or uninitialized messages. Further, additional messages have been identified that can be associated with issues, and some messages are ignored. CheckLog has several additional arguments for managing input, notifications, and how the macro operates.
 
 # Dependencies
 
@@ -67,8 +69,8 @@ The following keywords and phrases are identified by the CheckLog macro as issue
 The following phrases are excluded from identification as issues. All keywords found in comments are excluded. However, CheckLog does not attempt to reconcile multi-line comments, which brings me back to the point above: avoid use of the keywords or mask their use. Masking the keywords in multi-line comments avoids identification of the comment as an issue. The specific messages excluded include variable messages, a couple of SAS-generated messages, and library messages which will result in more serious issues if they are used.
 
 * Variable Messages
-  * "_ERROR_ = 0"
-  * "IF _ERROR_"
+  * "`_ERROR_ = 0`"
+  * "`IF _ERROR_`"
   * "Set the error detection macro..."
 * SAS Messages
   * "The macro … completed compilation without errors."
