@@ -15,7 +15,7 @@ The following macro programs act as functions, and should only be used where fun
 
 **Notes**
 
-The following macro programs, listed under Code Helpers, are similar to the above macros in that they output a value, like a function. However, they operate in the macro language itself, not within a DATA or PROC step.
+The following macro programs, listed under [Code Helpers](https://github.com/chris-swenson/sasmacros/wiki/Code-Helpers), are similar to the above macros in that they output a value, like a function. However, they operate in the macro language itself, not within a DATA or PROC step.
 
 * Ext
 * NObs
