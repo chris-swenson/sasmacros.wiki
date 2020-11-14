@@ -1,5 +1,3 @@
-Example code that demonstrate some of the issues that can be caught by the macro. Some of these issues are difficult to identify or are rare, and I have tried to compile a list of the stranger examples.
-
 The following are samples of issues that occur in the SAS log that may be difficult to replicate or discover.
 
 # Meaning of an Identifier After Quoted Text
