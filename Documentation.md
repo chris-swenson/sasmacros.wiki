@@ -2,7 +2,18 @@ Here are some general notes about my reasoning for some of the processes within 
 
 # CheckLog
 
-The CheckLog macro is documented separately because it is much more detailed than the other general macros. Additionally, users can sign up to receive an email notification when updates to the macro are released. Given the nature of the macro, I felt that it was important to be able to notify users ASAP when changes occurred.
+The CheckLog macro is documented separately because it is much more detailed than the other general macros.
+* [Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
+  * [Dependencies](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#dependencies)
+  * [Features](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#features)
+  * [Issues Identified](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-identified)
+  * [Issues Ignored](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-ignored)
+  * [References](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#references)
+* CheckLog Documentation
+  * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
+  * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
+  * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
+  * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
 # CompCon
 
