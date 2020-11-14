@@ -1,7 +1,7 @@
 Several macros related to data quality, including some mentioned here. The following macro programs are very useful in testing the quality of data.
 
 * CheckLog
-  * Checks the log for issues, including lines with error, warning, invalid, or uninitialized messages. See more at its very own page. Includes options to check the current log, a directory of logs, or a specific log, in addition to emailing results, popping-up messages, playing a sound, and lots of other options.
+  * Checks the log for issues, including lines with error, warning, invalid, or uninitialized messages. See more at its very own page: [CheckLog Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction) Includes options to check the current log, a directory of logs, or a specific log, in addition to emailing results, popping-up messages, playing a sound, and lots of other options.
 * CompCon
   * COMPares the CONtents of two data sets to see how much they match. Includes options to redirect output to a library other than WORK, rename the output, change the ID variable from VARNUM to NAME, exclude specific types of comparisons (e.g., format), and change the maximum number of comparisons to be made (defaulted to the maximum, 32767).
 * DatePart
