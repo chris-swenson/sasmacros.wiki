@@ -24,6 +24,20 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 * Headers: Each macro contains a standard header section with metadata, including author, creation date, purpose, revisions, and arguments.
 * [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform): Feel free to send me feedback, comments, questions, or even macro revisions!
 
+## CheckLog
+
+* [Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
+  * [Dependencies](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#dependencies)
+  * [Features](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#features)
+  * [Issues Identified](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-identified)
+  * [Issues Ignored](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-ignored)
+  * [References](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#references)
+* CheckLog Documentation
+  * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
+  * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
+  * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
+  * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
+
 # SAS Global Forum 2012
 
 I wrote two papers for the SAS Global Forum in 2012. Here are the links to the full papers as well as links to the code documetation.
