@@ -1,9 +1,15 @@
 # Table of Contents
-* [Dependencies](https://github.com/chris-swenson/sasmacros/wiki/CheckLog#dependencies)
-* [Features](https://github.com/chris-swenson/sasmacros/wiki/CheckLog#features)
-* [Issues Identified](https://github.com/chris-swenson/sasmacros/wiki/CheckLog#issues-identified)
-* [Issues Ignored](https://github.com/chris-swenson/sasmacros/wiki/CheckLog#issues-ignored)
-* [References](https://github.com/chris-swenson/sasmacros/wiki/CheckLog#references)
+* Introduction
+  * [Dependencies](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#dependencies)
+  * [Features](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#features)
+  * [Issues Identified](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-identified)
+  * [Issues Ignored](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-ignored)
+  * [References](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#references)
+* [CheckLog Documentation](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation)
+  * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#arguments)
+  * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#example-usage)
+  * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#example-issues)
+  * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#enterprise-guide)
 
 The CheckLog macro reviews the current SAS log, external logs, or a directory of logs for issues, including lines with error, warning, invalid, or uninitialized messages. Further, additional messages have been identified that can be associated with issues, and some messages are ignored. CheckLog has several additional arguments for managing input, notifications, and how the macro operates.
 
