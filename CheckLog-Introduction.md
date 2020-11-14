@@ -13,6 +13,7 @@ The CheckLog macro reviews the current SAS log, external logs, or a directory of
   * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
   * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
   * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
+  * [Scripts](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Scripts)
   * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
 # Dependencies
