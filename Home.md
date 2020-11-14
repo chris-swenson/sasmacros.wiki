@@ -44,7 +44,7 @@ Alternatively, to store a macro in a compiled macro catalog:
  
 `%SiteMacros(ObsMac, type=store, lib=macros);`
 
-# SAS Global Forum 2012 Attendees
+# SAS Global Forum 2012
 
 I wrote two papers for the SAS Global Forum in 2012. Here are the links to the full papers as well as some details on how to use the code. Please visit [this page](https://github.com/chris-swenson/sasmacros/wiki/SAS-Global-Forum) for more information about the following papers:
 
