@@ -15,15 +15,12 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 
 The following code will allow users to run a specified macro immediately in the current SAS session. The following examples use ObsMac. Replace "ObsMac" with the desired macro.
 
-`/* Download SiteMacros macro */`
-
-`filename code url "http://goo.gl/j6QhS";`
-
-`%include code / nosource;`
-
-`filename code clear;`
-
-`%SiteMacros(ObsMac);`
+```/* Download SiteMacros macro */
+filename code url "http://goo.gl/j6QhS";
+%include code / nosource;
+filename code clear;
+%SiteMacros(ObsMac);
+```
 
 To save a macro in an autocall library:
  
