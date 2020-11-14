@@ -1,27 +1,27 @@
 These macro programs help the user write code by providing information.
 The following macro programs help the user write code by providing information.
 
-* Ext*
+* [Ext](https://github.com/chris-swenson/sasmacros/blob/master/ext.sas)*
   * Outputs the extension for a file either as a macro variable or as a value. Use as a value (e.g., in a PUT statement).
-* FindTable
+* [FindTable](https://github.com/chris-swenson/sasmacros/blob/master/findtable.sas)
   * Finds a table within a library based on a search term.
-* FindVar
+* [FindVar](https://github.com/chris-swenson/sasmacros/blob/master/findvar.sas)
   * Finds a variable within a library based on a search term.
-* IfPut
+* [IfPut](https://github.com/chris-swenson/sasmacros/blob/master/ifput.sas)
   * Writes IF/THEN statements with PUT as the output. Optionally use ELSE statement. Useful for quickly writing programs to check something and output a message if the conditions are met.
-* LengthCheck
+* [LengthCheck](https://github.com/chris-swenson/sasmacros/blob/master/lengthcheck.sas)
   * Output the maximum length for variables.
-* LibTbl
+* [LibTbl](https://github.com/chris-swenson/sasmacros/blob/master/libtbl.sas)
   * Split the library and table into two global macro variables for later use.
-* NObs*
+* [NObs](https://github.com/chris-swenson/sasmacros/blob/master/nobs.sas)*
   * Output the number of observations in a data set. Use as a value (e.g., in a PUT statement).
-* NVars*
+* [NVars](https://github.com/chris-swenson/sasmacros/blob/master/nvars.sas)*
   * Output the number of variables in a data set. Use as a value (e.g., in a PUT statement).
-* PrintType
+* [PrintType](https://github.com/chris-swenson/sasmacros/blob/master/printtype.sas)
   * Prints a list of objects from the SASHELP.VCATALG table, which stores information about formats, macro programs, fonts, etc. that can help a user determine what to use or where to find it.
-* TableInfo*
+* [TableInfo](https://github.com/chris-swenson/sasmacros/blob/master/tableinfo.sas)*
   * Output information about a table, including engine, label, type, sort, library, etc. to help the user write code or to create dynamic programs. Use as a value (e.g., in a PUT statement). Note that NObs and NVars are essentially subsets of this macro.
-* VarInfo*
+* [VarInfo](https://github.com/chris-swenson/sasmacros/blob/master/varinfo.sas)*
   * Output information about a variable, including type, length, format, etc. to help the user write code or to create dynamic programs. User as a value (e.g., in a PUT statement).
 
 \* These macro programs output a value, so they cannot be used independently (e.g., %NObs(table) ). (For a list of similar macro programs, see [Functions](https://github.com/chris-swenson/sasmacros/wiki/Functions).) They must be used where values can be output, for example:
