@@ -8,11 +8,14 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 
 ## General
 
-* [SAS Autocall Libraries](https://support.sas.com/documentation/cdl/en/hostwin/69955/HTML/default/viewer.htm#p0xt2y567w49ewn1tzwdkrsjs1k6.htm) [External]: Please review how to set up SAS autocall libraries. The macro programs provided in this repository work best when downloaded into an autocall library. Alternatively, users can %include each file one at a time. 
-* Arguments: The header of each macro contains a list of arguments and a short description of the argument. Additionally, most arguments are validated as required, specific values, or criteria specific to the macro.
-* [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation): Notes on some of the macros regarding the reasons behind the process.
-* Headers: Each macro contains a standard header section with metadata, including author, creation date, purpose, revisions, and arguments.
-* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]: Feel free to send me feedback, comments, questions, or even macro revisions!
+* [SAS Autocall Libraries](https://support.sas.com/documentation/cdl/en/hostwin/69955/HTML/default/viewer.htm#p0xt2y567w49ewn1tzwdkrsjs1k6.htm) [External]
+  * Please review how to set up SAS autocall libraries. The macro programs provided in this repository work best when downloaded into an autocall library. Alternatively, users can %include each file one at a time. 
+* Internal Documentation
+  * Most of the macro programs contain a standard header, including a short description of the purpose of the program, authorship information (name, date, changelong), and the definitions of each argument, sometimes including acceptable values. Some arguments are validated in the program, for example, checking for required arguments, specific sets of values (e.g., Y/N), and specific criteria (e.g., the table exists).
+* [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation)
+  * Documentation on selected macro programs, including notes regarding the reasoning behind the process.
+* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]
+  * Feel free to send me feedback, comments, questions, or even macro revisions!
 
 ## Categories
 
