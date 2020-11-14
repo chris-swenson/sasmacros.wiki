@@ -11,7 +11,7 @@
 * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
 * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
-# Author [External]
+# Author
 * Christopher A. Swenson
 * [About & Contact](http://www.cswenson.com/p/about.html)
 * [Professional Samples](http://www.cswenson.com/)
