@@ -12,7 +12,8 @@
 * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
 # Author [External]
-* [Christopher A. Swenson: About & Contact](http://www.cswenson.com/p/about.html)
+* Christopher A. Swenson
+* [About & Contact](http://www.cswenson.com/p/about.html)
 * [Professional Samples](http://www.cswenson.com/)
 * [Resume](http://www.cswenson.com/p/resume.html)
 * [References](http://www.cswenson.com/p/references.html)
