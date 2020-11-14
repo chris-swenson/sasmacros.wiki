@@ -15,6 +15,7 @@ Several macros related to data quality, including some mentioned here. The follo
   * Rename the output prefix (defaulted to the input data set).
   * "Suggest" possible variables involved in duplication using the DupVar macro (see above).
   * Setting the output message as "expected", meaning the user was aware of the duplicates and there is no need for the WARNING messages in the log. This option is useful for splitting a data set with known duplicates in order to handle the duplicates separately from the single records, without having to code up the same thing separately.
+  * Review the [DupCheck Samples](https://github.com/chris-swenson/sasmacros/wiki/DupCheck-Samples) for more details.
 * DupVar
   * The DupVar macro is similar to the DupCheck macro, except it searches for variables that may be involved in duplication given the "by" variables (grouping variables) specified. The only available option is whether to run the macro in test mode.
 * Exist*
