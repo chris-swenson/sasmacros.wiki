@@ -28,8 +28,8 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 
 I wrote two papers for the SAS Global Forum in 2012. Here are the links to the full papers as well as links to the code documetation.
 
-* [An Advanced, Multi-Featured Macro Program for Reviewing Logs](http://support.sas.com/resources/papers/proceedings12/098-2012.pdf)
+* [An Advanced, Multi-Featured Macro Program for Reviewing Logs](http://support.sas.com/resources/papers/proceedings12/098-2012.pdf) [External]
   * [CheckLog Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
-* [Standardized Macro Programs for Macro Variable Manipulation](http://support.sas.com/resources/papers/proceedings12/060-2012.pdf)
+* [Standardized Macro Programs for Macro Variable Manipulation](http://support.sas.com/resources/papers/proceedings12/060-2012.pdf) [External]
   * [Macro Variable Manipulation](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
   * [Macro Variable Manipulation Examples](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Examples)
