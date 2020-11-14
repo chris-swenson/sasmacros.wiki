@@ -39,5 +39,3 @@ Please visit [this page](need link!) for more information about the following pa
 
 * An Advanced, Multi-Featured Macro Program for Reviewing Logs
 * Standardized Macro Programs for Macro Variable Manipulation
-
-Disclaimer: The SAS macros on this site are provided "as-is". The user is responsible for testing the code on their platform. The user agrees that the author will not, under any circumstances, be held accountable for any damages of any type that result from using these macros. Please review the license.
