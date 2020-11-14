@@ -104,6 +104,58 @@ Users can also send an email as part of the notification. Simply specify a TO= a
 
 Here are samples of what the email would look like, depending on the type of check: Sample Emails.
 
+## Email Examples
+
+Here are some examples of what the emails from CheckLog look like:
+
+**Example 1**
+
+[Subject: CheckLog: No Issues Detected]
+
+```
+The following log or directory was checked: C:\Dir\SubDir\Code.log
+
+There are no issues in the log.
+```
+
+**Example 2**
+
+[Subject: CheckLog: Issues Detected]
+
+```
+The following log or directory was checked: C:\Dir\SubDir\Log1.txt
+
+There are issues in the logs. Please check Log_issues for a list of logs with issues.
+
+Summary:
+
+  Error = 2
+  Warning = 1
+
+To review the code in SAS, submit the following program:
+
+%CheckLog(C:\Dir\SubDir\Code.log);
+```
+
+**Example 3**
+
+[Subject: CheckLog: Issues Detected]
+
+```
+The following log or directory was checked: C:\Dir\SubDir\
+
+There are issues in the logs. Please check Logs_w_issues for a list of logs with issues.
+
+Logs with issues:
+
+   C:\Dir\SubDir\Log1.txt
+   C:\Dir\SubDir\Log2.txt
+
+To review the code in SAS, submit the following program:
+
+   %CheckLog(C:\Dir\SubDir\);
+```
+
 # Reviewing the Results
 
 If the log is checked automatically or in a batch file, it is difficult to read through the text file output for issues. To re-create the log in the current interactive SAS session, use the RELOG= option. (The PM argument is set to N since the user probably knows the log has issues and there's no need for the pop-up message.)
