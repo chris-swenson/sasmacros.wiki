@@ -1,4 +1,6 @@
-# An Advanced, Multi-Featured Macro Program for Reviewing Logs (Paper)
+I wrote two papers for the SAS Global Forum in 2012. Here are the links to the full papers as well as some details on how to use the code. 
+
+[An Advanced, Multi-Featured Macro Program for Reviewing Logs](http://support.sas.com/resources/papers/proceedings12/098-2012.pdf)
 
 The following code will allow you to run the CheckLog macro immediately in your current SAS session.
 
@@ -8,7 +10,7 @@ filename code url "http://goo.gl/H2zu9";
 filename code clear;
 ```
 
-# Standardized Macro Programs for Macro Variable Manipulation (Paper)
+[Standardized Macro Programs for Macro Variable Manipulation](http://support.sas.com/resources/papers/proceedings12/060-2012.pdf)
 
 The following code will allow you to run the macros discussed in the paper immediately in your current SAS session.
 
