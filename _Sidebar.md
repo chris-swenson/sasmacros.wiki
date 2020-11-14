@@ -9,6 +9,7 @@
 * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
 * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
 * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
+* [Scripts](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Scripts)
 * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
 # Author
