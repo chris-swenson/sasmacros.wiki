@@ -4,7 +4,8 @@ I wrote two papers for the SAS Global Forum in 2012. Here are the links to the f
 
 The following code will allow you to run the CheckLog macro immediately in your current SAS session.
 
-```/* Download and Compile CheckLog */
+```
+/* Download and Compile CheckLog */
 filename code url "http://goo.gl/H2zu9";
 %include code / nosource;
 filename code clear;
@@ -14,7 +15,8 @@ filename code clear;
 
 The following code will allow you to run the macros discussed in the paper immediately in your current SAS session.
 
-```/* Download SiteMacros macro */
+```
+/* Download SiteMacros macro */
 filename code url "http://goo.gl/j6QhS";
 %include code / nosource;
 filename code clear;
