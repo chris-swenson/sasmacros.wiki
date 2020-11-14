@@ -20,6 +20,7 @@ The CheckLog macro reviews the current SAS log, external logs, or a directory of
 
 * DirList.sas
 * NObs.sas
+* These macro programs are available in this repository.
 
 # Features
 
