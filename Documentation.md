@@ -36,6 +36,22 @@ The DupVar macro is used instead of copying the code in case changes need to be 
 
 This macro uses similar processing as the DupCheck macro using SQL to count records instead of sorting.
 
+# Macro Variable Manipulation
+
+The following macro programs create macro variables for use later in the code, except for DelVars, which deletes macro variables.
+* ColumnVars
+* DelVars
+* IntoList
+* ObsMac
+* SetVars
+* TableVars
+* VarMac
+
+## Documentation Pages
+* [Macro Variable Manipulation](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
+* [Macro Variable Manipulation Examples](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Examples)
+* [Macro Variable Manipulation Demonstration](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Demonstration)
+
 # OpenTable
 
 I created this macro because I was tired of looking up the last table I just made or when I needed to find a table lost among thousands of tables in a very large library (e.g., 10,000+ tables).
