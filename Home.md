@@ -2,7 +2,7 @@ Welcome to my SAS macro program repository! The best way to explore the macros a
 
 The macros on this site were developed using Base SAS 9.1.3, Base SAS 9.2, and SAS Enterprise Guide 9.3 on Windows. Many may work on non-Windows platforms. Before using any macro in production, please review the code, check for dependencies, and test the macro for compatibility within your system.
 
-Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) if you have any questions or feedback regarding these macros.
+Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External] if you have any questions or feedback regarding these macros.
 
 # Categories
 
