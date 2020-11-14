@@ -24,6 +24,26 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 * Headers: Each macro contains a standard header section with metadata, including author, creation date, purpose, revisions, and arguments.
 * [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform): Feel free to send me feedback, comments, questions, or even macro revisions!
 
+# Use Immediately
+
+The following code will allow users to run a specified macro immediately in the current SAS session. The following examples use ObsMac. Replace "ObsMac" with the desired macro.
+
+```
+/* Download SiteMacros macro */
+filename code url "http://goo.gl/j6QhS";
+%include code / nosource;
+filename code clear;
+%SiteMacros(ObsMac);
+```
+
+To save a macro in an autocall library:
+ 
+`%SiteMacros(ObsMac, type=save, lib=macros);`
+
+Alternatively, to store a macro in a compiled macro catalog:
+ 
+`%SiteMacros(ObsMac, type=store, lib=macros);`
+
 # SAS Global Forum 2012 Attendees
 
 I wrote two papers for the SAS Global Forum in 2012. Here are the links to the full papers as well as some details on how to use the code. Please visit [this page](https://github.com/chris-swenson/sasmacros/wiki/SAS-Global-Forum) for more information about the following papers:
