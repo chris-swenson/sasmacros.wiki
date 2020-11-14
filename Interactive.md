@@ -3,7 +3,7 @@
 The following macro programs introduce additional interactivity with the Base SAS software.
 
 * CheckLog
-  * Able to check the current log for issues and notify the user of the status of the log. Find out more on the CheckLog page.
+  * Able to check the current log for issues and notify the user of the status of the log. Find out more on the CheckLog page: [CheckLog Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
 * MessageBox
   * Pops up messages using Windows pop-up message boxes, which allows for more complex pop-up boxes, including those with OK, OK/Cancel, Abort/Retry/Ignore, Yes/No/Cancel, Yes/No, and Retry/Cancel buttons.
 * OpenTable
