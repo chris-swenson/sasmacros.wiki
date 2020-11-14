@@ -6,7 +6,6 @@
 
 # Author
 * Christopher A. Swenson
-* Email: chris@cswenson.com
 * [SAS Macro Program Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform)
 * [About & Contact](http://www.cswenson.com/p/about.html)
 * [Professional Samples](http://www.cswenson.com/)
