@@ -5,8 +5,8 @@
   * [Issues Identified](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-identified)
   * [Issues Ignored](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-ignored)
   * [References](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#references)
-* [CheckLog Documentation](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation)
-  * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#arguments)
+* CheckLog Documentation
+  * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
   * [Example Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#example-usage)
   * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#example-issues)
   * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Documentation#enterprise-guide)
