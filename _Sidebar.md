@@ -6,10 +6,10 @@
 
 # CheckLog
 * [Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
-* [Arguments] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
-* [Issues] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
-* [Usage] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
-* [Enterprise Guide] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
+* [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
+* [Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
+* [Usage](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
+* [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
 # Author
 * Christopher A. Swenson
