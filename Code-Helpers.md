@@ -24,8 +24,7 @@ The following macro programs help the user write code by providing information.
 * VarInfo*
   * Output information about a variable, including type, length, format, etc. to help the user write code or to create dynamic programs. User as a value (e.g., in a PUT statement).
 
-Notes
-* These macro programs output a value, so they cannot be used independently (e.g., %NObs(table) ). (For a list of similar macro programs, see Functions.) They must be used where values can be output, for example:
+\* These macro programs output a value, so they cannot be used independently (e.g., %NObs(table) ). (For a list of similar macro programs, see [Functions](https://github.com/chris-swenson/sasmacros/wiki/Functions).) They must be used where values can be output, for example:
 
 ```
 data _null_;
