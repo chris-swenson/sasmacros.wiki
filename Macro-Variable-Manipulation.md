@@ -6,6 +6,9 @@ Macro programs that create macro variables should do the following:
 
 The following macro programs create macro variables for use later in the code, except for DelVars, which deletes macro variables.
 
+* ColumnVars
+  * Set macro variables for tables from SASHELP.VColumn, one variable per column.
+  * Output: Multiple macro variables, one for each column.
 * DelVars
   * Delete all user macro variables. This is best used to clear out macro variables before moving on to another process in order to avoid conflicting or mistaken values. A list of macro variables can be excluded from deletion.
 * IntoList
