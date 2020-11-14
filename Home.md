@@ -45,5 +45,6 @@ I wrote two papers for the SAS Global Forum in 2012. Here are the links to the f
 * [An Advanced, Multi-Featured Macro Program for Reviewing Logs](http://support.sas.com/resources/papers/proceedings12/098-2012.pdf) [External]
   * [CheckLog Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
 * [Standardized Macro Programs for Macro Variable Manipulation](http://support.sas.com/resources/papers/proceedings12/060-2012.pdf) [External]
-  * [Macro Variable Manipulation](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
-  * [Macro Variable Manipulation Examples](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Examples)
+  * [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
+  * [Examples](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Examples)
+  * [Demonstration](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Demonstration)
