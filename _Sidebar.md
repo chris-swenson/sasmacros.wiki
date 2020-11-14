@@ -2,8 +2,14 @@
 * [Home](https://github.com/chris-swenson/sasmacros/wiki)
 * [Categories](https://github.com/chris-swenson/sasmacros/wiki/Categories)
 * [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation)
-* [CheckLog](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
 * [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]
+
+# CheckLog
+* [Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
+* [Arguments] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
+* [Issues] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
+* [Usage] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Usage)
+* [Enterprise Guide] (https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
 # Author
 * Christopher A. Swenson
