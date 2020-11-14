@@ -1,8 +1,6 @@
-# Example Usage
-
 The following examples demonstrate how CheckLog can be used.
 
-## Current Log
+# Current Log
 
 Note: Checking the current log in Enterprise Guide is a bit different than in Base SAS. See the Enterprise Guide page for details.
 
@@ -16,7 +14,7 @@ The macro can also be set to a keyboard shortcut by defining a keyboard shortcut
 
 Using the keyboard shortcut (I use SHIFT+F6, since F6 is the shortcut for the log window) will always check the current log. This is very useful for development or review of another programmer's code.
 
-## External Log
+# External Log
 
 Specify the specific directory, file name, and extension of the log to check in the first argument:
 
@@ -28,7 +26,7 @@ It may also be helpful, when checking non-SAS logs, to specify additional keywor
 
 For more examples on the KEYWORD= argument, see below.
 
-## Directory of Logs
+# Directory of Logs
 
 Specify the directory to check in the first argument:
 
@@ -46,7 +44,7 @@ To also scan for subdirectories within a directory (Window only), specify the SU
 
 `%CheckLog(C:\Dir\SubDir\, subdir=Y, ext=txt);`
 
-## Specify the Output Data Set Name
+# Specify the Output Data Set Name
 
 Use the OUT= argument to change the output data set name.
 
@@ -56,7 +54,7 @@ Use the OUT= argument to change the output data set name.
 
 **Note**: This will not work when reviewing a directory. Each imported log will take the name of the original file name, modified to work as a SAS data set name (e.g., dashes and spaces convert to underscores).
 
-## Add Custom Keywords
+# Add Custom Keywords
 
 Users may wish to review non-SAS logs or user-defined issue keywords (e.g., CAUTION). Use the KEYWORD= argument to specify additional keywords.
 
@@ -66,7 +64,7 @@ More than one word can be specified.
 
 `%CheckLog(C:\Dir\SubDir\External.log, keyword=CAUTION ALERT);`
 
-## Exclude Phrases
+# Exclude Phrases
 
 In order to exclude specific phrases, store the phrases in a data set. It would be wise to use a permanent data set.
 
@@ -82,7 +80,7 @@ Note: Data set options can be used. For example, if a data set with phrases to e
 
 **WARNING**: Do not exclude phrases searched for by the CheckLog program. This feature is best used for phrases that cannot be excluded in general, like when data set names include the word "ERROR" in the name. To exclude the phrases that CheckLog searches for would be to circumvent the purpose of the macro. Nonetheless, this can be done and it is best to do so in the actual macro code. Simply comment out the particular search to exclude.
 
-## Notifications
+# Notifications
 
 It's not always necessary to pop-up a message about the status of the log for the user to review.
 
@@ -106,7 +104,7 @@ Users can also send an email as part of the notification. Simply specify a TO= a
 
 Here are samples of what the email would look like, depending on the type of check: Sample Emails.
 
-## Reviewing the Results
+# Reviewing the Results
 
 If the log is checked automatically or in a batch file, it is difficult to read through the text file output for issues. To re-create the log in the current interactive SAS session, use the RELOG= option. (The PM argument is set to N since the user probably knows the log has issues and there's no need for the pop-up message.)
 
@@ -126,7 +124,7 @@ To test or review the macro itself, turn on the test feature using the TEST= arg
 
 Note: Typically this type of argument is simply a Yes/No flag (Y/N); however, given the nature of the macro, I wanted to use something longer and different in case of user error. Since the macro could actually find itself within the log, this would provide confusing or even meaningless results.
 
-## Conditional Processing
+# Conditional Processing
 
 The user can abort the currently running SAS code if an issue is encountered. (Caution: This feature causes version 9.1.3 to crash when CheckLog is used from a shortcut after a prior run has aborted.)
 
@@ -152,7 +150,7 @@ The ISSUES macro variable contains the total number of issues encountered in the
 %ConditionalProcess;
 ```
 
-## "Buffered" Arguments
+# "Buffered" Arguments
 
 Specific arguments are "buffered" in the sense that they are scanned one item at a time by the CheckLog macro. These arguments allow for more than one value. For example, if the user wants to email two people, specify both email address in the TO= argument separated by spaces. Here are the buffered arguments:
 
@@ -164,7 +162,7 @@ The EXCLUDE= argument could be listed here, except it scans for two different th
 
 **Note**: I use the term "buffer" based on the common usage of a macro program option called PARMBUFF, the use of which usually requires the macro program to iterate through each value based on a set of delimiters (e.g., commas or spaces). Essentially, PARMBUFF can be used to replace all macro arguments. For more on this topic, read these articles: %MACRO statement, SYSPBUFF Automatic Macro Variable,  A PARMBUFF Parsing Macro.
 
-## Flag Arguments
+# Flag Arguments
 
 The following arguments are simply Y/N (for Yes/No) flags:
 
@@ -176,7 +174,7 @@ The following arguments are simply Y/N (for Yes/No) flags:
 
 The TEST= argument is sort of a flag. As mentioned above, I wanted it to be more difficult to run the macro in test mode to avoid any confusion, so the "Yes" value is actually "test" (lower case).
 
-## Use Everything
+# Use Everything
 
 It's not possible to use every feature in one piece of code, but here are two examples of using most of the features in one go:
 
