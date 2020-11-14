@@ -22,7 +22,7 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 * Arguments: The header of each macro contains a list of arguments and a short description of the argument. Additionally, most arguments are validated as required, specific values, or criteria specific to the macro.
 * [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation): Notes on some of the macros regarding the reasons behind the process.
 * Headers: Each macro contains a standard header section with metadata, including author, creation date, purpose, revisions, and arguments.
-* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform): Feel free to send me feedback, comments, questions, or even macro revisions!
+* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]: Feel free to send me feedback, comments, questions, or even macro revisions!
 
 ## CheckLog
 
