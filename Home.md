@@ -4,7 +4,14 @@ The macros on this site were developed using Base SAS 9.1.3, Base SAS 9.2, and S
 
 Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External] if you have any questions or feedback regarding these macros.
 
-# Categories
+# Documentation
+
+* Arguments: The header of each macro contains a list of arguments and a short description of the argument. Additionally, most arguments are validated as required, specific values, or criteria specific to the macro.
+* [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation): Notes on some of the macros regarding the reasons behind the process.
+* Headers: Each macro contains a standard header section with metadata, including author, creation date, purpose, revisions, and arguments.
+* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]: Feel free to send me feedback, comments, questions, or even macro revisions!
+
+## Categories
 
 * [Arcane Code](https://github.com/chris-swenson/sasmacros/wiki/Arcane-Code)
 * [Code Generation](https://github.com/chris-swenson/sasmacros/wiki/Code-Generation)
@@ -16,13 +23,6 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 * [Macro Variable Manipulation](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
 * [Special Requests](https://github.com/chris-swenson/sasmacros/wiki/Special-Requests)
 * [Stored Processes](https://github.com/chris-swenson/sasmacros/wiki/Stored-Processes)
-
-# Documentation
-
-* Arguments: The header of each macro contains a list of arguments and a short description of the argument. Additionally, most arguments are validated as required, specific values, or criteria specific to the macro.
-* [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation): Notes on some of the macros regarding the reasons behind the process.
-* Headers: Each macro contains a standard header section with metadata, including author, creation date, purpose, revisions, and arguments.
-* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]: Feel free to send me feedback, comments, questions, or even macro revisions!
 
 ## CheckLog
 
