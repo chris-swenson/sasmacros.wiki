@@ -1,7 +1,7 @@
 These macro programs are essentially long, complex, stored processes that enable to the user to efficiently re-use programs without copying-and-pasting the code, which would cause issues when one version is changed but not another. These macro programs are more typical of what is found online and in-house.
 
 * CheckLog
-  * Check logs for issues. See the CheckLog page for more information.
+  * Check logs for issues. See the CheckLog page for more information: [CheckLog Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
 * CompressDS
   * Compress a data set using either the DATA step or PROC DATASETS.
 * CopyData
