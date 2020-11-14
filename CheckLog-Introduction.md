@@ -32,8 +32,8 @@ The CheckLog macro reviews the current SAS log, external logs, or a directory of
 * Abort the current SAS session when issues are found.
 * Execute the macro from a keyboard shortcut or via a Windows icon or context menu (see Scripts page).
 * Support for UNIX, z/OS, OpenVMS, and Windows.
-* See the Arguments page for more details.
-* **Note:** In Enterprise Guide, CheckLog cannot export the current log. See the Enterprise Guide page for more details.
+* See the [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments) page for more details.
+* **Note:** In Enterprise Guide, CheckLog cannot export the current log. See the [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide) page for more details.
 
 # Issues Identified
 
