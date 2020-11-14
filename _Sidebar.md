@@ -7,8 +7,8 @@
 
 # Author
 * Christopher A. Swenson
-* [About & Contact](http://www.cswenson.com/p/about.html)
-* [Professional Samples](http://www.cswenson.com/)
-* [Resume](http://www.cswenson.com/p/resume.html)
-* [References](http://www.cswenson.com/p/references.html)
-* [Blog](http://blog.cswenson.com/)
+* [About & Contact](http://www.cswenson.com/p/about.html) [External]
+* [Professional Samples](http://www.cswenson.com/) [External]
+* [Resume](http://www.cswenson.com/p/resume.html) [External]
+* [References](http://www.cswenson.com/p/references.html) [External]
+* [Blog](http://blog.cswenson.com/) [External]
