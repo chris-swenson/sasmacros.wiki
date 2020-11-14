@@ -9,6 +9,8 @@ The following macro programs help the user write code by providing information.
   * Finds a variable within a library based on a search term.
 * IfPut
   * Writes IF/THEN statements with PUT as the output. Optionally use ELSE statement. Useful for quickly writing programs to check something and output a message if the conditions are met.
+* LengthCheck
+  * Output the maximum length for variables.
 * LibTbl
   * Split the library and table into two global macro variables for later use.
 * NObs*
