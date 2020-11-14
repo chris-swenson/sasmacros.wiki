@@ -7,7 +7,7 @@ These macro programs are essentially long, complex, stored processes that enable
 * CopyData
   * Copy data from one library to another, with various additional options.
 * CopyFile
- * Copy a file using an operating system command.
+  * Copy a file using an operating system command.
 * DirList
   * Generate a data set that contains a listing of the files in a directory, optionally including subdirectories and filtering for a specific extension.
 * DropTable
