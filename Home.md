@@ -1,4 +1,4 @@
-Welcome to my SAS macros sharing site! The best way to explore the macros available here is to search the site or review the [categories](need link!).
+Welcome to my SAS macros sharing site! The best way to explore the macros available here is to search the site or review the [categories](https://github.com/chris-swenson/sasmacros/wiki/Categories).
 
 The macros on this site were developed using SAS 9.1.3 and 9.2 on Windows. Many may work on non-Windows platforms. Before using any macro in production, please review the code, check for dependencies, and test the macro for compatibility within your system.
 
