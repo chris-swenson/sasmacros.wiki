@@ -12,6 +12,11 @@
 * [Scripts](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Scripts)
 * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
+# Macro Variable Manipulation
+* [Introduction](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
+* [Examples](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Examples)
+* [Demonstration](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Demonstration)
+
 # Author
 * Christopher A. Swenson
 * [About & Contact](http://www.cswenson.com/p/about.html) [External]
