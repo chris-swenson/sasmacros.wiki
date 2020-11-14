@@ -25,9 +25,11 @@ The following macro programs help the user write code by providing information.
 Notes
 * These macro programs output a value, so they cannot be used independently (e.g., %NObs(table) ). (For a list of similar macro programs, see Functions.) They must be used where values can be output, for example:
 
+```
 data _null_;
     if %nobs(table) = 0 then put NOTE: There are no records in TABLE.;
 run;
+```
 
 Or using the macro language:
 
@@ -35,6 +37,7 @@ Or using the macro language:
 
 Using IF/THEN logic, the user could write dynamic programs, for example, using the macro language:
 
+```
 %macro ReviewTable(table) / des='Review the contents of a table in different ways based on its size';
 
     /* Check if the table exists */
@@ -84,3 +87,4 @@ Using IF/THEN logic, the user could write dynamic programs, for example, using t
     %end;
 
 %mend ReviewTable;
+```
