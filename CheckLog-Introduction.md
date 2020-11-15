@@ -4,7 +4,6 @@ The [CheckLog](https://github.com/chris-swenson/sasmacros/blob/master/checklog.s
 
 # Table of Contents
 * Introduction
-  * [Dependencies](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#dependencies)
   * [Features](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#features)
   * [Issues Identified](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-identified)
   * [Issues Ignored](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction#issues-ignored)
@@ -16,23 +15,19 @@ The [CheckLog](https://github.com/chris-swenson/sasmacros/blob/master/checklog.s
   * [Scripts](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Scripts)
   * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
-# Dependencies
-
-* [DirList.sas](https://github.com/chris-swenson/sasmacros/blob/master/dirlist.sas)
-* [NObs.sas](https://github.com/chris-swenson/sasmacros/blob/master/nobs.sas)
-* These macro programs are available in this repository.
-
 # Features
 
-* Check the current log, an external log, or a directory of logs, including subdirectories (requires the DirList macro program).
-* Set the extension that is used in directory mode.
-* Add keywords to the search.
-* Exclude specific phrases, stored in a permanent data set.
+* Check the current log, an external log, or a directory of logs, including subdirectories (requires the [DirList](https://github.com/chris-swenson/sasmacros/blob/master/dirlist.sas) macro program).
+  * The extension used to locate logs can be set (e.g., "txt" instead of "log")
+  * For *nix users (Linux, Unix), switching DirList with [LsList](https://github.com/chris-swenson/sasmacros/blob/master/lslist.sas) would be best. This would require light editing of the CheckLog macro program source code.
+Set the extension that is used in directory mode.
+* Add custom keywords to the search.
+* Exclude custom phrases, stored in a permanent data set.
 * Notify users by pop-up message, sound, or email.
 * Include additional detail in notifications.
 * Recreate the log in the current interactive SAS session by overwriting the current log with the imported log.
-* Abort the current SAS session when issues are found.
-* Execute the macro from a keyboard shortcut or via a Windows icon or context menu (see Scripts page).
+* Abort the current SAS session when issues are found. This is useful for flow control.
+* Execute the macro from a keyboard shortcut or via a Windows icon or context menu (see [Scripts](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Scripts) page).
 * Support for UNIX, z/OS, OpenVMS, and Windows.
 * See the [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments) page for more details.
 * **Note:** In Enterprise Guide, CheckLog cannot export the current log. See the [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide) page for more details.
@@ -87,7 +82,7 @@ The following phrases are excluded from identification as issues. All keywords f
   * "Unable to copy the SASUSER registry to work registry..."
   * "User does not have appropriate authorization level for..."
 
-The last set of library messages was excluded because in the environment in which I developed the macro, a default autoexec ran with SAS that assigned several libraries I did not have rights to access. Since I could not modify the autoexec or disable the attempt to assign these libraries, these messages were useless when identified as issues. Further, libraries may or may not be used in any given program, and if they are used, other errors will indicate the source of the problem.
+The last set of library messages was excluded because the environment in which I developed the macro, a default autoexec ran when SAS started that assigned several libraries I did not have rights to access. Since I could not modify the autoexec or disable the attempt to assign these libraries, these messages were useless when identified as issues. Further, libraries may or may not be used in any given program, and if they are used, other errors will indicate the source of the problem.
 
 # References
 
