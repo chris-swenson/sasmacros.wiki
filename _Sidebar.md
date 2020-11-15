@@ -4,6 +4,11 @@
 * [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation)
 * [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]
 
+# Subscriptions
+* [News feed](http://feeds.feedburner.com/chris-sas-macros)
+* [Email](http://feedburner.google.com/fb/a/mailverify?uri=chris-sas-macros&loc=en_US)
+* Watch on GitHub!
+
 # CheckLog
 * [Introduction](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Introduction)
 * [Arguments](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Arguments)
