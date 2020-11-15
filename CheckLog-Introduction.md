@@ -1,6 +1,6 @@
 # About
 
-The CheckLog macro reviews the current SAS log, external logs, or a directory of logs for issues, including lines with error, warning, invalid, or uninitialized messages. Further, additional messages have been identified that can be associated with issues, and some messages are ignored. CheckLog has several additional arguments for managing input, notifications, and how the macro operates.
+The [CheckLog](https://github.com/chris-swenson/sasmacros/blob/master/checklog.sas) macro reviews the current SAS log, external logs, or a directory of logs for issues, including lines with error, warning, invalid, or uninitialized messages. Further, additional messages have been identified that can be associated with issues, and some messages are ignored. CheckLog has several additional arguments for managing input, notifications, and how the macro operates.
 
 # Table of Contents
 * Introduction
@@ -18,8 +18,8 @@ The CheckLog macro reviews the current SAS log, external logs, or a directory of
 
 # Dependencies
 
-* DirList.sas
-* NObs.sas
+* [DirList.sas](https://github.com/chris-swenson/sasmacros/blob/master/dirlist.sas)
+* [NObs.sas](https://github.com/chris-swenson/sasmacros/blob/master/nobs.sas)
 * These macro programs are available in this repository.
 
 # Features
