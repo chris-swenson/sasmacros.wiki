@@ -8,7 +8,7 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
 
 Subscribe to updates to all of the SAS macros on this website.
 
-* Subscribe by [news feed](http://feeds.feedburner.com/chris-sas-macros) or by [email](http://feedburner.google.com/fb/a/mailverify?uri=chris-sas-macros&amp;loc=en_US).
+* Subscribe by [news feed](http://feeds.feedburner.com/chris-sas-macros) [External] or by [email](http://feedburner.google.com/fb/a/mailverify?uri=chris-sas-macros&amp;loc=en_US) [External].
 * If you log in to GitHub, you can "watch" a repository as well. Review this [help page](https://docs.github.com/en/free-pro-team@latest/github/managing-subscriptions-and-notifications-on-github/viewing-your-subscriptions) for more information.
 
 # Documentation
