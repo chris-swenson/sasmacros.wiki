@@ -44,6 +44,14 @@ Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2b
   * [Example Issues](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Example-Issues)
   * [Enterprise Guide](https://github.com/chris-swenson/sasmacros/wiki/CheckLog-Enterprise-Guide)
 
+## Macro Variable Manipulation
+
+A set of macro programs that create and manage macro variables for later use in the code.
+
+* [Macro Variable Manipulation](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation)
+* [Macro Variable Manipulation Examples](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Examples)
+* [Macro Variable Manipulation Demonstration](https://github.com/chris-swenson/sasmacros/wiki/Macro-Variable-Manipulation-Demonstration)
+
 # SAS Global Forum 2012
 
 I wrote two papers for the SAS Global Forum in 2012. Here are the links to the full papers as well as links to the code documetation.
