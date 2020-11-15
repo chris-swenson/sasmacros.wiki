@@ -4,6 +4,13 @@ The macros on this site were developed using Base SAS 9.1.3, Base SAS 9.2, and S
 
 Feel free to [contact me](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External] if you have any questions or feedback regarding these macros.
 
+# Subscriptions
+
+Subscribe to updates to all of the SAS macros on this website.
+
+* Subscribe by [news feed](http://feeds.feedburner.com/chris-sas-macros) or by [email](http://feedburner.google.com/fb/a/mailverify?uri=chris-sas-macros&amp;loc=en_US).
+* If you log in to GitHub, you can "watch" a repository as well. Review this [help page](https://docs.github.com/en/free-pro-team@latest/github/managing-subscriptions-and-notifications-on-github/viewing-your-subscriptions) for more information.
+
 # Documentation
 
 ## General
