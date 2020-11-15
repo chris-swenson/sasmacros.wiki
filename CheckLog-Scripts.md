@@ -2,10 +2,15 @@ The following scripts extend SAS and work with some of the macros available on t
 
 # Descriptions
 
-* CheckLog.vbs - Runs CheckLog from a Windows icon and asks the user which file to check.
-* CheckLogSendTo.vbs - Runs CheckLog from a Windows context menu, using the active file or directory. Additionally, it asks the user if any additional arguments are desired.
-* LaunchSAS.vbs - Launches SAS with a custom Windows title, useful for launching multiple SAS sessions named by project, process, or some other identifier.
-* Note: All of these files require VBScript (Visual Basic Script). VBScript is available for Linux via Mono. The instructions below are Windows-based and will require changes for other operating systems.
+* [CheckLog.vbs](https://github.com/chris-swenson/sasmacros/blob/master/scripts/CheckLog.vbs)
+  * Runs CheckLog from a Windows icon and asks the user which file to check.
+* [CheckLogSendTo.vbs](https://github.com/chris-swenson/sasmacros/blob/master/scripts/CheckLogSendTo.vbs)
+  * Runs CheckLog from a Windows context menu, using the active file or directory. Additionally, it asks the user if any additional arguments are desired.
+* [LaunchSAS.txt](https://github.com/chris-swenson/sasmacros/blob/master/scripts/LaunchSAS.txt)
+  * Launches SAS with a custom Windows title, useful for launching multiple SAS sessions named by project, process, or some other identifier.
+  * This one requires the user to change the extension from "txt" to "vbs". 
+
+**Note**: All of these files require VBScript (Visual Basic Script). VBScript is available for Linux via Mono. The instructions below are Windows-based and will require changes for other operating systems.
 
 # Instructions
 
