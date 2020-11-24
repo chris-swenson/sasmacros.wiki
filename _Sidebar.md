@@ -2,7 +2,7 @@
 * [Home](https://github.com/chris-swenson/sasmacros/wiki)
 * [Categories](https://github.com/chris-swenson/sasmacros/wiki/Categories)
 * [Documentation](https://github.com/chris-swenson/sasmacros/wiki/Documentation)
-* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]
+* [Send Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeY7vQptoFP2baYQwYwG8alY1f4WL73K11d6iZ2lhOVlZqbAw/viewform) [External]
 
 # Subscriptions
 * [News feed](http://feeds.feedburner.com/chris-sas-macros) [External]
