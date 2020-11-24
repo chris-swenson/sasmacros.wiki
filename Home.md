@@ -72,7 +72,9 @@ I wrote two papers for the SAS Global Forum in 2012. Here are the links to the f
 
 # User Feedback
 
-The following feedback was sent by users. 
+My macro programs were featured in a demonstration of a [macro library documentation program](https://www.clinbay.com/ClinMacroDoc) [External]. 
+
+The following feedback was sent by users.
 
 > My co-worker and I have been reviewing your CheckLog.sas script with great interest. It is by far the most advanced and well-documented SAS script I ever came across. We are especially impressed by your constant efforts in maintaining and improving the script.
 
