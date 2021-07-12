@@ -6,7 +6,7 @@
 
 # Subscriptions
 * [News feed](http://feeds.feedburner.com/chris-sas-macros) [External]
-* [Email](http://feedburner.google.com/fb/a/mailverify?uri=chris-sas-macros&loc=en_US) [External]
+* [Email](http://eepurl.com/hDukxb) [External]
 * Watch on GitHub!
 
 # CheckLog
